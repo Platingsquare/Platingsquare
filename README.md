@@ -6,23 +6,23 @@
 </div>
 
 ---
-
-## 🔧 Quick Stats
+<!--
+/* ## 🔧 Quick Stats
 
 <!-- Primary Stat Sources - Using Official/More Stable Instances -->
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Platingsquare&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Platingsquare's GitHub Stats" />
+<!-- <img height="180" src="https://github-readme-stats.vercel.app/api?username=Platingsquare&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Platingsquare's GitHub Stats" /> 
 
 <br/>
 
-<!-- Top Languages - Using Official Instance -->
+Top Languages - Using Official Instance 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Platingsquare&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
 
 <br/><br/>
 
-<!-- Activity Graph - Standard Reliable Endpoint -->
+ Activity Graph - Standard Reliable Endpoint 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Platingsquare&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000" width="100%" alt="Activity Graph" />
+*/  -->
 
----
 
 ## 🧑‍💻 Who I Am
 
