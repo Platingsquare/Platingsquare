@@ -42,13 +42,11 @@ When I'm not flashing firmware or debugging breadboards, you'll find me training
 |---------|--------|-------------|
 | **IoT25 Program**<br>*Systemutvecklare inbyggda system*<br>Sweden · 2025–2027 | **University Admission**<br>KTH Sweden \| MIT \| NYU \| Stanford USA | Embedded Systems<br>C++/Rust/Python<br>Cybersecurity Standards<br>Low-Level Programming<br>ETSI EN Compliance (Vuln Mgmt, Auth, Testing) |
 
-### Upcoming Courses (Late 2026)
+### Remaining Courses (Late 2026)
 
 | Course Name |
 |-------------|
-| Nätverk och systemintegration |
-| Big data |
-| Data och IT-säkerhet |
+
 | Automation för fastighet och industri |
 
 > ✅ Studying technical materials in **Swedish**, writing code comments in **English**.
