@@ -46,7 +46,6 @@ When I'm not flashing firmware or debugging breadboards, you'll find me training
 
 | Course Name |
 |-------------|
-
 | Automation för fastighet och industri |
 
 > ✅ Studying technical materials in **Swedish**, writing code comments in **English**.
